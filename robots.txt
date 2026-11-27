@@ -1,0 +1,3 @@
+User-agent: *
+
+Sitemap: https://yawarportfolio.onrender.com/sitemap.xml
